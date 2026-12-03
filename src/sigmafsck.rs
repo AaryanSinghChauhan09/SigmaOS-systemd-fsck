@@ -1,6 +1,6 @@
 //! SigmaFSCK - Filesystem Repair Tool
 //!
-//! Inspired by fsck, this module provides comprehensive filesystem checking
+//! SigmaOS-native component
 //! and repair capabilities including integrity verification, error detection,
 //! and automatic repair.
 

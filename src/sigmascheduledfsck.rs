@@ -1,6 +1,6 @@
 //! SigmaScheduledFSCK - Scheduled Filesystem Integrity Check Daemon
 //!
-//! Inspired by Linux systemd-fsck, tune2fs periodic mount/time checking, and e2fsck,
+//! SigmaOS-native component
 //! this module provides automated, interval-based, and mount-count-based filesystem
 //! integrity verification for SigmaOS.
 //!
