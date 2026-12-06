@@ -11,7 +11,6 @@
 //! - Safe postponement / deferral policies
 //! - Global instance and convenience API
 
-
 extern crate alloc;
 use alloc::collections::BTreeMap;
 use alloc::string::{String, ToString};
@@ -185,7 +184,7 @@ impl SigmaScheduledFSCK {
     pub fn is_due(&self, device_path: &str, current_timestamp: u64) -> bool {
         self.targets
             .get(device_path)
-            .map_or(false, |t| t.is_check_due(current_timestamp))
+            .is_some_and(|t| t.is_check_due(current_timestamp))
     }
 
     /// Find all devices due for checking
@@ -253,7 +252,9 @@ pub fn init_sigmascheduledfsck() {
 
 /// Get global SigmaScheduledFSCK instance
 pub fn get_sigmascheduledfsck() -> Option<std::sync::MutexGuard<'static, SigmaScheduledFSCK>> {
-    SIGMA_SCHEDULED_FSCK_INSTANCE.get().and_then(|m| m.lock().ok())
+    SIGMA_SCHEDULED_FSCK_INSTANCE
+        .get()
+        .and_then(|m| m.lock().ok())
 }
 
 /// Convenience function to check if a device is due for check

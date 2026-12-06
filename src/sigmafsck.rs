@@ -4,7 +4,6 @@
 //! and repair capabilities including integrity verification, error detection,
 //! and automatic repair.
 
-
 extern crate alloc;
 use alloc::collections::BTreeMap;
 use alloc::string::String;
@@ -276,7 +275,10 @@ impl SigmaFSCK {
 
     /// List results with errors
     pub fn list_results_with_errors(&self) -> Vec<&CheckResult> {
-        self.check_results.values().filter(|r| r.total_errors > 0).collect()
+        self.check_results
+            .values()
+            .filter(|r| r.total_errors > 0)
+            .collect()
     }
 
     /// List results with critical errors
@@ -326,8 +328,7 @@ pub fn check_filesystem(
     filesystem_type: FilesystemType,
     mode: CheckMode,
 ) -> Option<CheckResult> {
-    get_sigmafsck()
-        .map(|mut fsck| fsck.check_filesystem(filesystem_path, filesystem_type, mode))
+    get_sigmafsck().map(|mut fsck| fsck.check_filesystem(filesystem_path, filesystem_type, mode))
 }
 
 #[cfg(test)]
