@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-systemd-fsck — fsck orchestration CLI.
 //!
 //! Commands:

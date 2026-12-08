@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-systemd-fsck: systemd-fsck backend — filesystem check
 //! orchestration like a real distro boot path.
