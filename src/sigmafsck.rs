@@ -577,7 +577,7 @@ mod tests {
 
     #[test]
     fn test_global_instance() {
-        let _guard = GLOBAL_TEST_LOCK.lock().unwrap();
+        let _guard = GLOBAL_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         init_sigmafsck();
 
         assert!(get_sigmafsck().is_some());
@@ -591,7 +591,7 @@ mod tests {
 
     #[test]
     fn test_convenience_check_filesystem() {
-        let _guard = GLOBAL_TEST_LOCK.lock().unwrap();
+        let _guard = GLOBAL_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         init_sigmafsck();
 
         let result = check_filesystem(
