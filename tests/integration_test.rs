@@ -1,10 +1,16 @@
-// Integration test for SigmaOS-systemd-fsck
-// Verifies the crate builds and links as a dependency.
-#![allow(unused_imports)]
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 
-use systemd_fsck as _;
+use systemd_fsck::{fsck_argv, fsck_supported, FsckMode};
 
 #[test]
-fn crate_links_and_runs() {
-    assert_eq!(2 + 2, 4);
+fn fsck_supports_ext4_and_builds_argv() {
+    // Arrange & Act
+    let supported = fsck_supported("ext4");
+    let argv = fsck_argv("/dev/sda1", "ext4", FsckMode::CheckOnly);
+
+    // Assert
+    assert!(supported);
+    assert!(argv.is_some());
+    assert!(!fsck_supported("bogus-fs-xyz"));
 }
