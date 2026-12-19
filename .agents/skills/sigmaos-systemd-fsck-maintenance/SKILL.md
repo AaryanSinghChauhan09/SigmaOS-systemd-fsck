@@ -1,6 +1,6 @@
 ---
 name: sigmaos-systemd-fsck-maintenance
-description: Maintain SigmaOS-systemd-fsck (system): systemd fsck
+description: "Maintain SigmaOS-systemd-fsck (system): systemd fsck"
 ---
 
 # SigmaOS-systemd-fsck Maintenance & Parity Skill
