@@ -25,12 +25,12 @@ Use this skill whenever modifying `SigmaOS-systemd-fsck` code, tests, manifests,
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** Compiles and passes AAA unit tests
+- **Next Milestone:** Hardware and runtime integration
+- **CI Workflows:** ci.yml, component-ci.yml, test.yml
+- **Git State:** `main` @ fb7e902; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
