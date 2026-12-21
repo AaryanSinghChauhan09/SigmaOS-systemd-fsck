@@ -4,7 +4,7 @@ systemd fsck
 
 ## Overview
 
-`SigmaOS-systemd-fsck` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-systemd-fsck` — systemd-fsck backend — filesystem check. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
