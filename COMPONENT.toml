@@ -3,7 +3,7 @@ name = "SigmaOS-systemd-fsck"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-systemd-fsck — Init System component for SigmaOS."
+description = "systemd-fsck backend — filesystem check"
 upstream = []
 
 [contract]
