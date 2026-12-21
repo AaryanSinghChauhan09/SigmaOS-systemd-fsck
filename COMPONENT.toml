@@ -7,7 +7,7 @@ description = "systemd-fsck backend — filesystem check"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-systemd-fsck"]
 depends_on = []
 
 [maturity]
