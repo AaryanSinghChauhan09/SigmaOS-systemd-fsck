@@ -1,6 +1,6 @@
 # SigmaOS-systemd-fsck
 
-- **Description:** systemd fsck
+- **Description:** SigmaOS-systemd-fsck — Init System component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 4 source file(s), ~1536 non-empty LOC
 - **Tests:** `tests/` present
