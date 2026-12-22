@@ -4,7 +4,7 @@ systemd fsck
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-systemd-fsck`
 - **Maturity:** Implemented
 - **Language:** rust
 
