@@ -329,6 +329,9 @@ pub fn unit_states() -> io::Result<Vec<(String, String, String)>> {
 
 use std::fs;
 
+pub mod sigmafsck;
+pub mod sigmascheduledfsck;
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -406,5 +409,3 @@ mod tests {
         }
     }
 }
-pub mod sigmafsck;
-pub mod sigmascheduledfsck;
