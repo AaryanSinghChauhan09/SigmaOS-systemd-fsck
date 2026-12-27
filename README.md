@@ -2,7 +2,7 @@
 
 - **Description:** systemd-fsck backend — filesystem check
 - **Language:** rust · **Maturity:** Implemented
-- **Implementation:** Rust crate — 4 source file(s), ~1536 non-empty LOC
+- **Implementation:** Rust crate — 4 source file(s), ~1537 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `sigmaos-systemd-fsck`
 
