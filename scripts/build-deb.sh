@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: systemd-fsck backend — filesystem check
- systemd-fsck backend — filesystem check
+ SigmaOS component: systemd-fsck backend — filesystem check
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
