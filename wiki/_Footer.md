@@ -1,0 +1,1 @@
+**SigmaOS-systemd-fsck** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-fsck) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-fsck/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
